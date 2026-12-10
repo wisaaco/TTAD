@@ -60,10 +60,12 @@ Welcome to TTAD-master's documentation!
    notebooks/07_MachineLearning/01_Introduction
    notebooks/07_MachineLearning/02_PredictiveModelling
    notebooks/07_MachineLearning/03_Activity_LinearRegression
+   notebooks/07_MachineLearning/03b_Ejercicio2
    notebooks/07_MachineLearning/04_Regression
    notebooks/07_MachineLearning/04b_Ejercicio1
    notebooks/07_MachineLearning/04b_Ejercicio2
    notebooks/07_MachineLearning/05_Classification
+   notebooks/07_MachineLearning/05b_Ejercicio1
    notebooks/07_MachineLearning/06_Clustering
 
    

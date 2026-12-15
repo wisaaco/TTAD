@@ -10,14 +10,13 @@ build:
   tools:
     python: "3.13"
   jobs:
-    build:
-      # Override the default HTML build so the doctrees are written outside
-      # docs/. By default RTD uses `-d _build/doctrees` inside docs/, and
-      # because docs/notebooks is a symlink, nbsphinx then emits wrong
-      # relative paths for notebook output images (matplotlib plots), which
-      # are never copied to _images/ and appear broken on the site.
-      html:
-        - python -m sphinx -T -b html -d $READTHEDOCS_OUTPUT/doctrees docs $READTHEDOCS_OUTPUT/html
+    # docs/notebooks is a symlink to ../notebooks. With the symlink, nbsphinx
+    # emits wrong relative paths for notebook output images (matplotlib
+    # plots): they are never copied to _images/ and appear broken on the
+    # site. Replace the symlink with a real copy before building.
+    pre_build:
+      - rm docs/notebooks
+      - cp -r notebooks docs/notebooks
 
 # Build documentation in the "docs/" directory with Sphinx
 sphinx:

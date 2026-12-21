@@ -16,7 +16,15 @@ build:
     # site. Replace the symlink with a real copy before building.
     pre_build:
       - rm docs/notebooks
-      - cp -r notebooks docs/notebooks
+      # Two Read the Docs projects share this file: the main one (Spanish) and
+      # its Catalan translation, which has its own notebooks and index.
+      - |
+        if [ "$READTHEDOCS_LANGUAGE" = "ca" ]; then
+          cp -r notebooks_ca docs/notebooks
+          cp docs/index_ca.rst docs/index.rst
+        else
+          cp -r notebooks docs/notebooks
+        fi
 
 # Build documentation in the "docs/" directory with Sphinx
 sphinx:

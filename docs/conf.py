@@ -23,10 +23,23 @@ extensions = [
 ]
 
 templates_path = ['_templates']
-exclude_patterns = []
+exclude_patterns = ['_build', 'index_ca.rst']
+
+# Read the Docs builds one project per language and sets READTHEDOCS_LANGUAGE.
+# Anything other than Catalan is the Spanish site. See .readthedocs.yaml.
+import os
+language = 'ca' if os.environ.get('READTHEDOCS_LANGUAGE') == 'ca' else 'es'
+
+
+def setup(app):
+    # In Catalan, smart quotes turn the apostrophe of l'**àxon** into a closing
+    # quote. The `smartquotes` option is not enough: nbsphinx also runs the
+    # docutils transform, which only looks at this setting.
+    if language == 'ca':
+        app.connect('builder-inited',
+                    lambda app: app.env.settings.update(smart_quotes=False))
 
 # Add the notebooks directory to the path
-import os
 import sys
 sys.path.insert(0, os.path.abspath('..'))
 sys.path.insert(0, os.path.abspath('../notebooks'))

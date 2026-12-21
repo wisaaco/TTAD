@@ -16,7 +16,7 @@ Welcome to TTAD-master's documentation!
    notebooks/00_Proyectos/03_Notebooks_y_scripts
    notebooks/00_Proyectos/04_Paths
    notebooks/00_Proyectos/05_Terminal
-   notebooks/00_Proyectos/06_Git
+   notebooks/00_Proyectos/06_git
 
 
 .. toctree::
@@ -63,10 +63,31 @@ Welcome to TTAD-master's documentation!
    notebooks/07_MachineLearning/03b_Ejercicio2
    notebooks/07_MachineLearning/05_Classification
    notebooks/07_MachineLearning/05b_Ejercicio1
+   notebooks/07_MachineLearning/0501_Ensemble
    notebooks/07_MachineLearning/04_Regression
    notebooks/07_MachineLearning/04b_Ejercicio1
    notebooks/07_MachineLearning/04b_Ejercicio2
    notebooks/07_MachineLearning/06_Clustering
+   notebooks/07_MachineLearning/06b_Ejercicio1
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Deep Learning
+
+   notebooks/08_DeepLearning/00_Introduccion
+   notebooks/08_DeepLearning/01_Perceptron
+   notebooks/08_DeepLearning/02_MLP
+   notebooks/08_DeepLearning/02b_Ejercicio1
+   notebooks/08_DeepLearning/03_MLP_sklearn
+   notebooks/08_DeepLearning/03b_Ejercicio1
+   notebooks/08_DeepLearning/04_PyTorch_Intro
+   notebooks/08_DeepLearning/05_PyTorch_Tabular
+   notebooks/08_DeepLearning/05b_Ejercicio1
+   notebooks/08_DeepLearning/06_Series_Temporales
+   notebooks/08_DeepLearning/06b_Ejercicio1
+   notebooks/08_DeepLearning/07_Texto_Preentrenados
+   notebooks/08_DeepLearning/08_FineTuning
+   notebooks/08_DeepLearning/08b_Ejercicio1
 
    
 

@@ -83,11 +83,11 @@ Benvinguts a la documentació de TTAD
    notebooks/08_DeepLearning/04_PyTorch_Intro
    notebooks/08_DeepLearning/05_PyTorch_Tabular
    notebooks/08_DeepLearning/05b_Ejercicio1
-   notebooks/08_DeepLearning/06_Series_Temporales
-   notebooks/08_DeepLearning/06b_Ejercicio1
-   notebooks/08_DeepLearning/07_Texto_Preentrenados
-   notebooks/08_DeepLearning/08_FineTuning
-   notebooks/08_DeepLearning/08b_Ejercicio1
+   .. notebooks/08_DeepLearning/06_Series_Temporales
+   .. notebooks/08_DeepLearning/06b_Ejercicio1
+   .. notebooks/08_DeepLearning/07_Texto_Preentrenados
+   .. notebooks/08_DeepLearning/08_FineTuning
+   .. notebooks/08_DeepLearning/08b_Ejercicio1
 
    
 

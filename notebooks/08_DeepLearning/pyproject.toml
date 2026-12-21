@@ -1,0 +1,17 @@
+[project]
+name = "08-deeplearning"
+version = "0.1.0"
+description = "TTAD - Unidad 8: Deep Learning"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.5",
+    "transformers>=4.46",
+    "datasets>=3.0",
+    "accelerate>=1.0",
+    "sentence-transformers>=3.2",
+    "tabpfn>=2.0",
+    "chronos-forecasting>=1.5",
+    "pyarrow>=17",
+    "scikit-learn==1.6.1",
+    "seaborn==0.13.2",
+]
